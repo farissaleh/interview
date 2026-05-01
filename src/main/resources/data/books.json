@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "price": 45.0,
+    "published_date": "2008-08-01",
+    "in_stock": true
+  },
+  {
+    "id": 2,
+    "title": "Effective Java",
+    "author": "Joshua Bloch",
+    "category": "Programming",
+    "price": 55.0,
+    "published_date": "2018-01-06",
+    "in_stock": true
+  },
+  {
+    "id": 3,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "category": "Programming",
+    "price": 50.0,
+    "published_date": "1999-10-30",
+    "in_stock": false
+  }
+]
